@@ -117,9 +117,10 @@ const experiences: Experience[] = [
       'Conception et développement, seul, d’un prototype web de formulaires administratifs.',
 
     description:
-      'Prototype web réalisé seul pendant mon stage, non déployé. Il propose un espace pour remplir une demande et un espace d’administration pour consulter les formulaires, les demandes urgentes et des statistiques.',
+      'Prototype web réalisé seul pendant mon stage, non déployé. Il propose un espace pour remplir une demande et un espace d’administration pour consulter les formulaires, les demandes urgentes et des statistiques. J’ai aussi développé une version ASP.NET, dont la migration n’a pas été finalisée.',
 
     technologies: [
+      'ASP.NET',
       'UML',
     ],
 
@@ -128,6 +129,7 @@ const experiences: Experience[] = [
       'Développement de la saisie des demandes en ligne.',
       'Développement de l’espace d’administration.',
       'Affichage de la localisation des communes.',
+      'Développement d’une version ASP.NET du prototype (migration non finalisée).',
     ],
 
     screenshots: [
