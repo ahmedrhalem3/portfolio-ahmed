@@ -590,6 +590,15 @@ function App() {
 
 
         <a
+          href={asset('cv/CV_Ahmed_RHALEM.pdf')}
+          download
+          className="cv-button"
+        >
+          Télécharger mon CV (PDF)
+        </a>
+
+
+        <a
           href="#about"
           className="scroll-down"
         >
@@ -664,6 +673,13 @@ function App() {
               <span>Recherche</span>
               <strong>
                 CDI en développement logiciel
+              </strong>
+            </div>
+
+            <div className="info-item">
+              <span>Disponibilité</span>
+              <strong>
+                Immédiate
               </strong>
             </div>
 
@@ -1851,7 +1867,8 @@ function App() {
 
             <p>
               Je cherche un CDI en développement C#/.NET.
-              Je suis mobile dans toute la France.
+              Je suis disponible immédiatement et mobile
+              dans toute la France.
             </p>
 
             <p>
@@ -1864,6 +1881,20 @@ function App() {
 
 
           <div className="contact-links">
+
+            <a
+              href={asset('cv/CV_Ahmed_RHALEM.pdf')}
+              download
+              className="contact-card"
+            >
+
+              <span>CV</span>
+
+              <strong>
+                Télécharger mon CV (PDF)
+              </strong>
+
+            </a>
 
             <a
               href="mailto:rhalem.ahmed3@gmail.com"
