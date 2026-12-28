@@ -71,16 +71,16 @@ const asset = (path: string) =>
 const experiences: Experience[] = [
   {
     id: 'winms',
-    period: 'Février 2026 — Août 2026',
+    period: 'Février 2026 — Juillet 2026',
     title: 'Ingénieur en développement C# (stage)',
     company: 'WiN-MS',
     projectTitle: 'TrinityStudio, partie « Generator »',
 
     shortDescription:
-      'Ajout d’une nouvelle partie à une application desktop WPF existante.',
+      'Création d’une nouvelle partie, de A à Z, dans une application desktop WPF existante.',
 
     description:
-      'TrinityStudio est une application desktop WPF qui existait avant mon stage. J’y ai ajouté une nouvelle partie, « Generator », et j’ai fait évoluer la gestion des licences.',
+      'TrinityStudio est une application desktop WPF qui existait avant mon stage. J’y ai créé de A à Z une nouvelle partie, « Generator », finalisée et intégrée à l’application. Elle remplace une gestion par fichiers CSV. J’ai ensuite commencé une seconde mission sur les licences, non finalisée à la fin du stage.',
 
     technologies: [
       'C#',
@@ -94,16 +94,18 @@ const experiences: Experience[] = [
     ],
 
     missions: [
-      'Ajout de la partie « Generator » à l’application existante.',
-      'Développement d’interfaces et de règles de contrôle pour créer, modifier et valider des fichiers de données.',
-      'Évolution de la gestion des licences : maintenabilité, traçabilité et sécurité.',
-      'Travail sur les écrans XAML, la logique métier et les données SQLite.',
+      'Conception de la base de données SQLite de la nouvelle partie.',
+      'Développement des écrans WPF/XAML et des ViewModels (MVVM), utilisables sur PC et tablette tactile.',
+      'Reprise des données CSV existantes, import et export.',
+      'Sécurisation des imports : validation des données et contrôle de l’intégrité des fichiers.',
+      'Tests fonctionnels manuels et intégration à l’application.',
+      'Début d’une seconde mission sur la gestion des licences (non finalisée).',
     ],
 
     confidentiality: true,
 
     highlight:
-      'Une nouvelle partie intégrée à une application existante, de l’interface aux données.',
+      'Une nouvelle partie finalisée et intégrée à l’application, de l’interface aux données, à la place de fichiers CSV.',
   },
 
   {
@@ -117,19 +119,22 @@ const experiences: Experience[] = [
       'Conception et développement, seul, d’un prototype web de formulaires administratifs.',
 
     description:
-      'Prototype web réalisé seul pendant mon stage, non déployé. Il propose un espace pour remplir une demande et un espace d’administration pour consulter les formulaires, les demandes urgentes et des statistiques. J’ai aussi développé une version ASP.NET, dont la migration n’a pas été finalisée.',
+      'Prototype web réalisé seul pendant mon stage en Python/Flask et MongoDB, non déployé. Il propose un espace pour remplir une demande et un espace d’administration pour consulter les formulaires, les demandes urgentes et des statistiques. J’ai ensuite engagé sa migration vers ASP.NET.',
 
     technologies: [
+      'Python',
+      'Flask',
+      'MongoDB',
       'ASP.NET',
       'UML',
     ],
 
     missions: [
       'Analyse des besoins et modélisation UML.',
-      'Développement de la saisie des demandes en ligne.',
-      'Développement de l’espace d’administration.',
+      'Développement de la saisie des demandes en ligne avec Python, Flask et MongoDB.',
+      'Développement de l’espace d’administration : connexion, suivi des demandes et statistiques.',
       'Affichage de la localisation des communes.',
-      'Développement d’une version ASP.NET du prototype (migration non finalisée).',
+      'Puis migration vers ASP.NET engagée.',
     ],
 
     screenshots: [
@@ -548,7 +553,7 @@ function App() {
           Ingénieur logiciel junior C#/.NET, diplômé en
           novembre 2026 du Master OPSIE de l&apos;Université
           Lumière Lyon 2, labellisé SecNumEdu par l&apos;ANSSI.
-          J&apos;ai terminé sept mois de stage en développement
+          J&apos;ai terminé six mois de stage en développement
           C# WPF chez WiN-MS. Je cherche un CDI en développement
           logiciel, où ma formation en sécurité est un atout.
 
@@ -1553,6 +1558,9 @@ function App() {
               <span>SQL</span>
               <span>SQLite</span>
               <span>MySQL</span>
+              <span>Python</span>
+              <span>Flask</span>
+              <span>MongoDB</span>
               <span>UML</span>
               <span>Git</span>
               <span>GitLab</span>
@@ -1570,8 +1578,6 @@ function App() {
             <div className="skill-tags">
               <span>ASP.NET</span>
               <span>SQL Server</span>
-              <span>Python</span>
-              <span>Flask</span>
               <span>Beautiful Soup</span>
               <span>Power BI</span>
               <span>JavaScript</span>
