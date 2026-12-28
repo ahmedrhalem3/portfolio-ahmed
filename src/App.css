@@ -247,6 +247,39 @@
 }
 
 
+.cv-button {
+  position: relative;
+
+  z-index: 1;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-height: 48px;
+
+  margin-top: 26px;
+  padding: 0 26px;
+
+  border-radius: 999px;
+
+  color: #ffffff;
+
+  background: #4f63e6;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  transition: background 0.25s ease;
+}
+
+
+.cv-button:hover {
+  background: #5f73f5;
+}
+
+
 .scroll-down {
   position: absolute;
 
