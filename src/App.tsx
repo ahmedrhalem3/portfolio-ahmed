@@ -71,16 +71,16 @@ const asset = (path: string) =>
 const experiences: Experience[] = [
   {
     id: 'winms',
-    period: 'Février 2026 — Août 2026',
-    title: 'Ingénieur Développement C# / WPF',
+    period: 'Février 2026 — Juillet 2026',
+    title: 'Ingénieur en développement C# (stage)',
     company: 'WiN-MS',
-    projectTitle: 'TRINITY / TrinityStudio',
+    projectTitle: 'TrinityStudio, partie « Generator »',
 
     shortDescription:
-      'Évolution d’une application desktop industrielle de configuration et de tests électriques.',
+      'Création d’une nouvelle partie, de A à Z, dans une application desktop WPF existante.',
 
     description:
-      'Participation à l’évolution de TrinityStudio, une application desktop WPF utilisée pour préparer et configurer des scénarios de tests de câblages électriques. Intervention sur plusieurs couches de l’application, depuis les interfaces XAML et les ViewModels jusqu’aux services métier et à la persistance SQLite.',
+      'TrinityStudio est une application desktop WPF qui existait avant mon stage. J’y ai créé de A à Z une nouvelle partie, « Generator », finalisée et intégrée à l’application. Elle remplace une gestion par fichiers CSV. J’ai ensuite commencé une seconde mission sur les licences, non finalisée à la fin du stage.',
 
     technologies: [
       'C#',
@@ -88,123 +88,53 @@ const experiences: Experience[] = [
       'WPF',
       'XAML',
       'MVVM',
-      'SQLite',
       'Prism',
+      'SQLite',
       'Git / GitLab',
-      'CSV',
-      'JSON',
     ],
 
     missions: [
-      'Refonte et fiabilisation de la persistance SQLite : relations entre entités, GUID, clés étrangères, transactions et suppressions contrôlées.',
-      'Développement d’un système d’import CSV transactionnel permettant de reconstruire des configurations métier complexes.',
-      'Conception des fonctions d’import/export total et partiel avec création du format d’échange .trinityexport.',
-      'Refonte des tests dynamiques et de la sélection des nodes avec les modes EACH, GROUP et CASCADE.',
-      'Amélioration de l’ergonomie WPF : DataGrid, popups, filtres, onglets, états visuels et optimisation pour une utilisation tactile.',
-      'Maintenance applicative, diagnostic des anomalies, journalisation et mise à jour de la documentation utilisateur.',
+      'Conception de la base de données SQLite de la nouvelle partie.',
+      'Développement des écrans WPF/XAML et des ViewModels (MVVM), utilisables sur PC et tablette tactile.',
+      'Reprise des données CSV existantes, import et export.',
+      'Sécurisation des imports : validation des données et contrôle de l’intégrité des fichiers.',
+      'Tests fonctionnels manuels et intégration à l’application.',
+      'Début d’une seconde mission sur la gestion des licences (non finalisée).',
     ],
 
     confidentiality: true,
 
     highlight:
-      'Intervention sur l’ensemble de la chaîne applicative : interface WPF, architecture MVVM, logique métier, persistance SQLite et import/export de configurations.',
-  },
-
-  {
-    id: 'medhub',
-    period: 'Avril 2024 — Août 2024',
-    title: 'Développeur Full Stack',
-    company: 'MEDHUB',
-    projectTitle: 'Application de gestion d’incidents',
-
-    shortDescription:
-      'Développement d’une application web permettant de centraliser et suivre le traitement des incidents.',
-
-    description:
-      'Participation au développement d’une application web permettant de centraliser les incidents, organiser leur traitement et suivre leur évolution depuis leur déclaration jusqu’à leur résolution.',
-
-    technologies: [
-      'C#',
-      '.NET',
-      'Développement Web',
-      'SQL',
-    ],
-
-    missions: [
-      'Développement du processus de création et de qualification des incidents.',
-      'Gestion des catégories, niveaux de priorité et statuts associés aux incidents.',
-      'Mise en place du workflow de suivi : création, prise en charge, traitement et résolution.',
-      'Développement de fonctionnalités de recherche, filtrage et consultation des incidents.',
-      'Exploitation de la base de données et développement des requêtes nécessaires au suivi des incidents.',
-      'Maintenance applicative, correction d’anomalies et participation aux évolutions fonctionnelles.',
-    ],
-
-    screenshots: [
-      {
-        src: asset('projects/medhub/acceuil.png'),
-        alt: 'Page d’accueil de MEDHUB',
-        title: 'Accueil',
-        description:
-          'Interface principale de l’application de gestion des incidents.',
-      },
-
-      {
-        src: asset('projects/medhub/demande.png'),
-        alt: 'Création d’une demande MEDHUB',
-        title: 'Création d’une demande',
-        description:
-          'Interface permettant de créer et renseigner une nouvelle demande.',
-      },
-
-      {
-        src: asset('projects/medhub/detail.png'),
-        alt: 'Détail d’une demande MEDHUB',
-        title: 'Détail d’une demande',
-        description:
-          'Consultation des informations et du suivi d’une demande sélectionnée.',
-      },
-
-      {
-        src: asset('projects/medhub/liste.png'),
-        alt: 'Liste des demandes MEDHUB',
-        title: 'Liste des demandes',
-        description:
-          'Vue permettant de consulter et suivre les demandes enregistrées.',
-      },
-    ],
+      'Une nouvelle partie finalisée et intégrée à l’application, de l’interface aux données, à la place de fichiers CSV.',
   },
 
   {
     id: 'commune-fes',
     period: 'Mai 2023 — Octobre 2023',
-    title: 'Développeur Full Stack',
+    title: 'Développeur web (stage de fin d’études)',
     company: 'Commune de Fès',
-    projectTitle: 'Gestion de formulaires administratifs',
+    projectTitle: 'Prototype de gestion de formulaires administratifs',
 
     shortDescription:
-      'Conception et développement individuel d’une application web de gestion de formulaires administratifs.',
+      'Conception et développement, seul, d’un prototype web de formulaires administratifs.',
 
     description:
-      'Conception et développement complet d’une application web de gestion de formulaires administratifs. La plateforme propose un espace utilisateur pour la saisie et la soumission des demandes, ainsi qu’un espace administrateur pour leur consultation, le suivi des demandes urgentes et la visualisation de statistiques.',
+      'Prototype web réalisé seul pendant mon stage en Python/Flask et MongoDB, non déployé. Il propose un espace pour remplir une demande et un espace d’administration pour consulter les formulaires, les demandes urgentes et des statistiques. J’ai ensuite engagé sa migration vers ASP.NET.',
 
     technologies: [
+      'Python',
+      'Flask',
+      'MongoDB',
       'ASP.NET',
-      'ASP.NET MVC',
-      '.NET Framework',
-      'Entity Framework Core',
-      'Microsoft SQL Server',
-      'Google Maps API',
       'UML',
-      'Sécurité des bases de données',
     ],
 
     missions: [
-      'Analyse des besoins, conception UML et développement complet de l’application web.',
-      'Développement du processus de saisie et de soumission des formulaires administratifs.',
-      'Conception et exploitation de la base SQL Server avec Entity Framework.',
-      'Développement de l’espace administrateur : authentification, consultation et gestion des demandes urgentes.',
-      'Intégration de Google Maps API pour afficher la localisation des différentes communes.',
-      'Mise en place de statistiques et de fonctionnalités de téléchargement de documents.',
+      'Analyse des besoins et modélisation UML.',
+      'Développement de la saisie des demandes en ligne avec Python, Flask et MongoDB.',
+      'Développement de l’espace d’administration : connexion, suivi des demandes et statistiques.',
+      'Affichage de la localisation des communes.',
+      'Puis migration vers ASP.NET engagée.',
     ],
 
     screenshots: [
@@ -213,7 +143,7 @@ const experiences: Experience[] = [
         alt: "Interface d'accueil de l'application Commune de Fès",
         title: "Interface d'accueil",
         description:
-          'Page principale destinée aux utilisateurs.',
+          'Prototype de stage, non déployé.',
       },
 
       {
@@ -235,7 +165,7 @@ const experiences: Experience[] = [
       {
         src: asset('projects/stage2/admin-dashboard.png'),
         alt: 'Tableau de bord administrateur',
-        title: 'Dashboard administrateur',
+        title: 'Espace d’administration',
         description:
           'Consultation et suivi des demandes enregistrées.',
       },
@@ -245,15 +175,15 @@ const experiences: Experience[] = [
   {
     id: 'elephant-vert',
     period: 'Juin 2022 — Septembre 2022',
-    title: 'Développeur',
+    title: 'Développeur C# (stage)',
     company: "L'Éléphant Vert",
     projectTitle: 'Application de gestion de stock',
 
     shortDescription:
-      'Conception et développement d’une application destinée au suivi et à la gestion des stocks.',
+      'Développement d’une application de suivi et de gestion des stocks.',
 
     description:
-      'Conception et développement d’une application de gestion de stock permettant de centraliser les produits, suivre les mouvements d’entrée et de sortie et améliorer la visibilité sur les quantités disponibles.',
+      'Développement en C# d’une application de gestion de stock : produits, entrées, sorties et quantités disponibles.',
 
     technologies: [
       'C#',
@@ -263,38 +193,9 @@ const experiences: Experience[] = [
     ],
 
     missions: [
-      'Analyse des besoins fonctionnels liés au suivi et à la gestion des stocks.',
-      'Développement des fonctionnalités de gestion des produits et des données associées.',
-      'Mise en place des opérations d’entrée et de sortie de stock.',
-      'Gestion et mise à jour des quantités disponibles dans le stock.',
-      'Conception et exploitation de la base de données MySQL.',
-      'Développement des opérations CRUD, recherche, filtrage et correction d’anomalies.',
-    ],
-
-    screenshots: [
-      {
-        src: asset('projects/elephantvert/interface.png'),
-        alt: "Interface principale de l'application de gestion de stock",
-        title: 'Interface principale',
-        description:
-          'Vue principale de l’application permettant de consulter les informations de stock.',
-      },
-
-      {
-        src: asset('projects/elephantvert/mouvement.png'),
-        alt: 'Gestion des mouvements de stock',
-        title: 'Mouvements de stock',
-        description:
-          'Interface permettant de suivre les entrées et sorties de stock.',
-      },
-
-      {
-        src: asset('projects/elephantvert/inventaire.png'),
-        alt: 'Inventaire du stock',
-        title: 'Inventaire',
-        description:
-          'Vue dédiée au contrôle et au suivi des quantités disponibles.',
-      },
+      'Analyse des besoins et rédaction du cahier des charges.',
+      'Conception de la base de données MySQL.',
+      'Gestion des produits et des mouvements de stock.',
     ],
   },
 ]
@@ -642,24 +543,19 @@ function App() {
 
 
         <h2>
-          Software Engineer
+          Ingénieur logiciel junior
           <span> · C# / .NET</span>
         </h2>
 
 
         <p className="intro">
 
-          Software Engineer spécialisé en C#/.NET, titulaire
-          d&apos;un Master en Organisation et Protection des
-          Systèmes d&apos;Information en Entreprise à
-          l&apos;Université Lumière Lyon 2. Expérimenté dans le
-          développement d&apos;applications desktop et web avec
-          C#, .NET, WPF, ASP.NET Core, React et Angular, ainsi
-          que dans la conception de bases de données et
-          d&apos;architectures applicatives. Mon parcours
-          m&apos;a également permis de développer de solides
-          bases en cybersécurité, sécurité applicative et bonnes
-          pratiques de développement.
+          Ingénieur logiciel junior C#/.NET, diplômé en
+          novembre 2026 du Master OPSIE de l&apos;Université
+          Lumière Lyon 2, labellisé SecNumEdu par l&apos;ANSSI.
+          J&apos;ai terminé six mois de stage en développement
+          C# WPF chez WiN-MS. Je cherche un CDI en développement
+          logiciel, où ma formation en sécurité est un atout.
 
         </p>
 
@@ -730,21 +626,16 @@ function App() {
           <div className="about-text">
 
             <p>
-              Je suis ingénieur logiciel spécialisé dans
-              le développement d&apos;applications en
-              C#/.NET, avec une expérience en développement
-              desktop, web et en conception
-              d&apos;applications maintenables.
+              Je développe des applications en C#/.NET, surtout
+              desktop avec WPF. J&apos;ai travaillé en stage sur
+              une application existante, de l&apos;interface aux
+              données.
             </p>
 
             <p>
-              Mon parcours m&apos;a également permis de
-              développer un intérêt particulier pour la
-              cybersécurité et la sécurité applicative.
-              Je souhaite aujourd&apos;hui évoluer dans un
-              environnement où je peux combiner
-              développement logiciel, qualité du code et
-              sécurité.
+              Mon master m&apos;a formé à la protection des
+              systèmes d&apos;information. Je cherche un poste de
+              développement, avec ou sans dimension sécurité.
             </p>
 
           </div>
@@ -754,7 +645,7 @@ function App() {
 
             <div className="info-item">
               <span>Profil</span>
-              <strong>Software Engineer</strong>
+              <strong>Ingénieur logiciel junior</strong>
             </div>
 
             <div className="info-item">
@@ -765,14 +656,21 @@ function App() {
             <div className="info-item">
               <span>Domaines</span>
               <strong>
-                Software Engineering · Cybersecurity
+                Développement logiciel · Sécurité applicative
               </strong>
             </div>
 
             <div className="info-item">
-              <span>Disponibilité</span>
+              <span>Recherche</span>
               <strong>
-                Septembre 2026
+                CDI en développement logiciel
+              </strong>
+            </div>
+
+            <div className="info-item">
+              <span>Localisation</span>
+              <strong>
+                Massy, mobile dans toute la France
               </strong>
             </div>
 
@@ -1196,9 +1094,10 @@ function App() {
           </h2>
 
           <p className="section-intro">
-            Sélectionnez un projet pour consulter ses
-            fonctionnalités, technologies et compétences
-            développées.
+            Projets réalisés pendant mes études. Le code source
+            n&apos;est plus disponible. Sélectionnez un projet
+            pour consulter ses fonctionnalités et ses
+            technologies.
           </p>
 
         </div>
@@ -1635,7 +1534,7 @@ function App() {
           </span>
 
           <h2>
-            Technologies & expertise
+            Compétences techniques
           </h2>
 
         </div>
@@ -1646,17 +1545,25 @@ function App() {
           <div className="skill-card">
 
             <h3>
-              Développement Backend .NET
+              Utilisées en stage
             </h3>
 
             <div className="skill-tags">
               <span>C#</span>
-              <span>.NET</span>
-              <span>.NET Framework</span>
-              <span>ASP.NET</span>
-              <span>ASP.NET Core</span>
-              <span>ASP.NET MVC</span>
-              <span>Entity Framework Core</span>
+              <span>.NET Framework 4.8</span>
+              <span>WPF</span>
+              <span>XAML</span>
+              <span>MVVM</span>
+              <span>Prism</span>
+              <span>SQL</span>
+              <span>SQLite</span>
+              <span>MySQL</span>
+              <span>Python</span>
+              <span>Flask</span>
+              <span>MongoDB</span>
+              <span>UML</span>
+              <span>Git</span>
+              <span>GitLab</span>
             </div>
 
           </div>
@@ -1665,13 +1572,17 @@ function App() {
           <div className="skill-card">
 
             <h3>
-              Applications Desktop
+              Utilisées en projets académiques
             </h3>
 
             <div className="skill-tags">
-              <span>WPF</span>
-              <span>XAML</span>
-              <span>MVVM</span>
+              <span>ASP.NET</span>
+              <span>SQL Server</span>
+              <span>Beautiful Soup</span>
+              <span>Power BI</span>
+              <span>JavaScript</span>
+              <span>HTML</span>
+              <span>CSS</span>
               <span>C++</span>
               <span>Qt</span>
             </div>
@@ -1682,109 +1593,17 @@ function App() {
           <div className="skill-card">
 
             <h3>
-              Développement Frontend
+              Notions
             </h3>
 
             <div className="skill-tags">
               <span>React</span>
               <span>Angular</span>
-              <span>TypeScript</span>
-              <span>JavaScript</span>
-              <span>HTML</span>
-              <span>CSS</span>
-            </div>
-
-          </div>
-
-
-          <div className="skill-card">
-
-            <h3>
-              Bases de données & Persistance
-            </h3>
-
-            <div className="skill-tags">
-              <span>Microsoft SQL Server</span>
-              <span>SQLite</span>
-              <span>MySQL</span>
-              <span>PostgreSQL</span>
-              <span>Entity Framework Core</span>
-              <span>SQL</span>
-            </div>
-
-          </div>
-
-
-          <div className="skill-card">
-
-            <h3>
-              Architecture & Qualité Logicielle
-            </h3>
-
-            <div className="skill-tags">
-              <span>MVVM</span>
-              <span>MVC</span>
-              <span>DDD</span>
+              <span>Java Spring Boot</span>
               <span>TDD</span>
-              <span>BDD</span>
-              <span>Clean Code</span>
-              <span>Code Review</span>
-            </div>
-
-          </div>
-
-
-          <div className="skill-card">
-
-            <h3>
-              Sécurité Applicative
-            </h3>
-
-            <div className="skill-tags">
-              <span>Authentication</span>
-              <span>Authorization</span>
-              <span>2FA</span>
-              <span>Encryption</span>
-              <span>Secure Coding</span>
-              <span>Database Security</span>
-            </div>
-
-          </div>
-
-
-          <div className="skill-card">
-
-            <h3>
-              Data, APIs & Intégration
-            </h3>
-
-            <div className="skill-tags">
-              <span>Web Scraping</span>
-              <span>Beautiful Soup</span>
-              <span>CSV</span>
-              <span>JSON</span>
-              <span>Google Maps API</span>
-              <span>Postman</span>
-              <span>Insomnia</span>
-              <span>Power BI</span>
-            </div>
-
-          </div>
-
-
-          <div className="skill-card">
-
-            <h3>
-              Outils & Environnement
-            </h3>
-
-            <div className="skill-tags">
-              <span>Git</span>
-              <span>GitLab</span>
-              <span>Visual Studio</span>
-              <span>VS Code</span>
-              <span>NuGet</span>
-              <span>SQLiteStudio</span>
+              <span>Docker</span>
+              <span>Azure DevOps</span>
+              <span>Tests automatisés</span>
             </div>
 
           </div>
@@ -1806,7 +1625,7 @@ function App() {
         <div className="section-heading">
 
           <span className="section-number">
-            05 — Formation
+            05 — Formation et certifications
           </span>
 
           <h2>
@@ -1858,7 +1677,11 @@ function App() {
               <div className="education-badges">
 
                 <span>
-                  Labellisation ANSSI
+                  Formation labellisée SecNumEdu par l&apos;ANSSI
+                </span>
+
+                <span>
+                  Diplôme obtenu en novembre 2026
                 </span>
 
 
@@ -1974,6 +1797,29 @@ function App() {
 
         </div>
 
+        <div className="certifications">
+
+          <h3>
+            Certifications
+          </h3>
+
+          <ul>
+            <li>
+              <strong>Ethical Hacker</strong>
+              <span>Cisco · 2025</span>
+            </li>
+            <li>
+              <strong>CCNAv7 : Introduction aux réseaux</strong>
+              <span>2023</span>
+            </li>
+            <li>
+              <strong>Linux Essentials</strong>
+              <span>2022</span>
+            </li>
+          </ul>
+
+        </div>
+
       </section>
 
 
@@ -2004,12 +1850,8 @@ function App() {
           <div className="contact-intro">
 
             <p>
-              Je suis actuellement ouvert aux
-              opportunités en développement logiciel,
-              notamment autour de C#/.NET, ainsi
-              qu&apos;aux environnements où le
-              développement et la sécurité peuvent
-              se compléter.
+              Je cherche un CDI en développement C#/.NET.
+              Je suis mobile dans toute la France.
             </p>
 
             <p>
@@ -2024,14 +1866,14 @@ function App() {
           <div className="contact-links">
 
             <a
-              href="mailto:Rhalem.ahmed3@gmail.com"
+              href="mailto:rhalem.ahmed3@gmail.com"
               className="contact-card"
             >
 
               <span>Email</span>
 
               <strong>
-                Rhalem.ahmed3@gmail.com
+                rhalem.ahmed3@gmail.com
               </strong>
 
             </a>
@@ -2043,7 +1885,7 @@ function App() {
             >
 
               <span>
-                Numéro Téléphone
+                Téléphone
               </span>
 
               <strong>
